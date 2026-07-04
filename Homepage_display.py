@@ -7,7 +7,7 @@ driver.get("https://www.amazon.com/")
 driver.maximize_window()
 time.sleep(10)
 
-# Todays deal click on homepage.
+# Today's deal click on homepage.
 driver.find_element(By.XPATH, "//a[@href='/gp/goldbox?ref_=nav_cs_gb']").click()
 
 # chrome close
